@@ -1,0 +1,9 @@
+
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+reports/*.pdf
+.DS_Store
+app_backup.py
