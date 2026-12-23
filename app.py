@@ -176,10 +176,18 @@ def create_instagram_url(username):
 # --------------------------------------------------
 
 st.set_page_config(
-    page_title="AI Resume & Job Matcher",
+    page_title="SK AI Resume Analyzer & Job Matcher",
     page_icon="🤖",
     layout="wide"
 )
+
+st.header("SK AI Resume Analyzer & Job Matcher")
+
+st.text("""
+Free AI-powered resume analyzer and job matching tool.
+Upload your resume, compare it with job descriptions,
+identify skill gaps and receive personalized career suggestions.
+""")
 
 apply_dark_theme()
 
